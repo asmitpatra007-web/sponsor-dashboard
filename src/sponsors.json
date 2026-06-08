@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "name": "Tata Consultancy Services",
+    "industry": "IT Services",
+    "tier": "platinum",
+    "amount": 100000
+  },
+  {
+    "id": 2,
+    "name": "Google India",
+    "industry": "Big Tech",
+    "tier": "platinum",
+    "amount": 150000
+  },
+  {
+    "id": 3,
+    "name": "Infosys",
+    "industry": "IT Services",
+    "tier": "gold",
+    "amount": 50000
+  },
+  {
+    "id": 4,
+    "name": "Razorpay",
+    "industry": "Fintech",
+    "tier": "gold",
+    "amount": 40000
+  },
+  {
+    "id": 5,
+    "name": "Amazon Web Services",
+    "industry": "Cloud",
+    "tier": "gold",
+    "amount": 45000
+  },
+  {
+    "id": 6,
+    "name": "Zomato",
+    "industry": "Food Tech",
+    "tier": "silver",
+    "amount": 20000
+  },
+  {
+    "id": 7,
+    "name": "Swiggy",
+    "industry": "Food Tech",
+    "tier": "silver",
+    "amount": 15000
+  },
+  {
+    "id": 8,
+    "name": "Paytm",
+    "industry": "Fintech",
+    "tier": "silver",
+    "amount": 17500
+  },
+  {
+    "id": 9,
+    "name": "Flipkart",
+    "industry": "E-Commerce",
+    "tier": "gold",
+    "amount": 35000
+  },
+  {
+    "id": 10,
+    "name": "BYJU'S",
+    "industry": "EdTech",
+    "tier": "silver",
+    "amount": 10000
+  },
+  {
+    "id": 11,
+    "name": "Notion",
+    "industry": "Productivity",
+    "tier": "in-kind",
+    "amount": 0
+  },
+  {
+    "id": 12,
+    "name": "GitHub",
+    "industry": "Developer Tools",
+    "tier": "in-kind",
+    "amount": 0
+  },
+  {
+    "id": 13,
+    "name": "Microsoft India",
+    "industry": "Big Tech",
+    "tier": "platinum",
+    "amount": 120000
+  }
+]
