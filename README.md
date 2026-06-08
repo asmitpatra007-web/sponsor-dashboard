@@ -1,5 +1,7 @@
 # React + Vite
 
+The site is live at: https://asmitpatra007-web.github.io/sponsor-dashboard/
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
